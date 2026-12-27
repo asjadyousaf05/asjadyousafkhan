@@ -2,7 +2,7 @@
 import { useEffect } from 'react';
 import { getProjectBySlug, projects } from '../data/projects';
 
-const DEFAULT_SITE_URL = 'https://asjadyousaf.online';
+const DEFAULT_SITE_URL = 'https://asjadyousaf.me';
 
 const normalizeBaseUrl = (url: string) => url.replace(/\/+$/, '');
 const normalizePathname = (pathname: string) => {

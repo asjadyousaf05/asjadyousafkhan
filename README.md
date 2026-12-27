@@ -37,7 +37,7 @@ MONGODB_URI=your_mongodb_connection_string
 MONGODB_DB_NAME=portfolio
 MONGODB_COLLECTION=incomming
 
-ALLOWED_ORIGINS=https://asjadyousaf.online,https://www.asjadyousaf.online
+ALLOWED_ORIGINS=https://asjadyousaf.me,https://www.asjadyousaf.me
 
 RESEND_API_KEY=your_resend_api_key
 RESEND_FROM=Portfolio Contact <onboarding@resend.dev>
@@ -46,7 +46,7 @@ RESEND_TO=asjadyousafkhan07@gmail.com
 GEMINI_API_KEY=your_gemini_api_key
 GEMINI_MODEL=gemini-2.5-flash
 
-VITE_SITE_URL=https://asjadyousaf.online
+VITE_SITE_URL=https://asjadyousaf.me
 ```
 
 ### Optional environment variables
@@ -65,8 +65,8 @@ VITE_API_BASE_URL=http://localhost:5174
 4. Add environment variables above.
 5. Deploy.
 6. Add domains in Vercel:
-   - `asjadyousaf.online`
-   - `www.asjadyousaf.online`
+   - `asjadyousaf.me`
+   - `www.asjadyousaf.me`
 
 ## Post-deploy checks
 1. Open `/api/health` and verify `{ "ok": true }`.
@@ -74,4 +74,4 @@ VITE_API_BASE_URL=http://localhost:5174
 3. Test chatbot -> `/api/chat` returns response from Gemini/fallback.
 4. Confirm GTM loads with container `GTM-WFCCLN9J`.
 5. In Google Search Console, submit:
-   - `https://asjadyousaf.online/sitemap.xml`
+   - `https://asjadyousaf.me/sitemap.xml`

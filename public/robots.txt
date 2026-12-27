@@ -2,6 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Host: asjadyousaf.online
+Host: asjadyousaf.me
 
-Sitemap: https://asjadyousaf.online/sitemap.xml
+Sitemap: https://asjadyousaf.me/sitemap.xml
