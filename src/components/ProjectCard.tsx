@@ -38,9 +38,8 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, delay = 0, visible =
           className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
           loading="lazy"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-900/20 to-transparent" />
         <div className="absolute left-4 top-4 flex max-w-[calc(100%-2rem)] flex-wrap items-center gap-2">
-          <span className="rounded-full bg-white/88 px-3 py-1 text-xs font-semibold text-slate-700 dark:bg-slate-900/84 dark:text-slate-100">
+          <span className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-slate-700 dark:bg-slate-900 dark:text-slate-100">
             {project.category}
           </span>
           {project.status && (

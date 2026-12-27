@@ -25,15 +25,16 @@ const SEO: React.FC<SEOProps> = ({ pathname }) => {
       ? `${activeProject.title} Case Study | Asjad Yousaf Khan`
       : pathname === '/projects'
         ? 'Projects | Asjad Yousaf Khan'
-        : 'Asjad Yousaf Khan | Junior AI/ML Engineer';
+        : 'Asjad Yousaf Khan | Software Engineer & AI Developer';
     const siteDescription = activeProject
       ? activeProject.summary
       : pathname === '/projects'
-        ? 'Complete portfolio of AI/ML, computer vision, NLP, RAG, generative AI, and web development projects by Asjad Yousaf Khan.'
-        : 'Junior AI/ML Engineer and Computer Science graduate building machine learning, computer vision, NLP, RAG, LangChain, and full-stack AI applications.';
+        ? 'SaaS products, AI/ML, computer vision, RAG and web development projects by Asjad Yousaf Khan, including Dine3D, WarshaRun and Tool Mixo.'
+        : 'Software Engineer and AI Developer building SaaS products businesses run on: Dine3D restaurant OS, WarshaRun workshop SaaS and Tool Mixo, plus machine learning, computer vision and RAG systems.';
     const siteKeywords = [
       'AI Engineer',
-      'Junior AI ML Engineer',
+      'SaaS Developer',
+      'Software Engineer',
       'MERN Developer',
       'MERN Stack Developer',
       'AI Software Developer',
@@ -126,7 +127,7 @@ const SEO: React.FC<SEOProps> = ({ pathname }) => {
     upsertMeta('property', 'og:type', 'website');
     upsertMeta('property', 'og:url', canonicalUrl);
     upsertMeta('property', 'og:image', ogImage);
-    upsertMeta('property', 'og:image:alt', 'Asjad Yousaf Khan - Junior AI/ML Engineer');
+    upsertMeta('property', 'og:image:alt', 'Asjad Yousaf Khan - Software Engineer and AI Developer');
     upsertMeta('property', 'og:image:type', 'image/jpeg');
     upsertMeta('property', 'og:image:width', '800');
     upsertMeta('property', 'og:image:height', '800');
@@ -137,7 +138,7 @@ const SEO: React.FC<SEOProps> = ({ pathname }) => {
     upsertMeta('name', 'twitter:title', siteTitle);
     upsertMeta('name', 'twitter:description', siteDescription);
     upsertMeta('name', 'twitter:image', ogImage);
-    upsertMeta('name', 'twitter:image:alt', 'Asjad Yousaf Khan - Junior AI/ML Engineer');
+    upsertMeta('name', 'twitter:image:alt', 'Asjad Yousaf Khan - Software Engineer and AI Developer');
 
     upsertLink('canonical', canonicalUrl);
     upsertLink('sitemap', sitemapUrl);
@@ -153,9 +154,9 @@ const SEO: React.FC<SEOProps> = ({ pathname }) => {
           name: 'Asjad Yousaf Khan',
           url: `${siteUrl}/`,
           image: ogImage,
-          jobTitle: 'Junior AI/ML Engineer',
+          jobTitle: 'Software Engineer & AI Developer',
           description:
-            'Junior AI/ML Engineer and Computer Science graduate building machine learning, computer vision, NLP, RAG, LangChain, and full-stack AI applications.',
+            'Software Engineer and AI Developer building SaaS products businesses run on: Dine3D restaurant OS, WarshaRun workshop SaaS and Tool Mixo, plus machine learning, computer vision and RAG systems.',
           email: 'mailto:asjadyousafkhan07@gmail.com',
           telephone: '+92-314-4704840',
           address: {

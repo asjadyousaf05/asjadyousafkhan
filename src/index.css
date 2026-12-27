@@ -431,14 +431,49 @@ html {
     }
   }
 
-  .case-study-hero {
-    position: relative;
-    min-height: 520px;
+  .case-study-frame {
     overflow: hidden;
-    border-radius: 1.5rem;
-    border: 1px solid rgba(148, 163, 184, 0.28);
+    border-radius: 1.25rem;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    background: rgb(248, 250, 252);
+    box-shadow: 0 28px 70px -40px rgba(15, 23, 42, 0.45);
+  }
+
+  .dark .case-study-frame {
     background: rgb(15, 23, 42);
-    box-shadow: 0 28px 70px -40px rgba(15, 23, 42, 0.8);
+    border-color: rgba(100, 116, 139, 0.45);
+  }
+
+  .case-study-frame-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.65rem 1rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.3);
+  }
+
+  .case-study-frame-dot {
+    width: 0.65rem;
+    height: 0.65rem;
+    border-radius: 9999px;
+    flex-shrink: 0;
+  }
+
+  .case-study-frame-url {
+    margin-left: 0.6rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    border-radius: 9999px;
+    background: rgba(148, 163, 184, 0.16);
+    padding: 0.2rem 0.8rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: rgb(71, 85, 105);
+  }
+
+  .dark .case-study-frame-url {
+    color: rgb(203, 213, 225);
   }
 
   .case-study-meta {

@@ -38,7 +38,7 @@ const Footer: React.FC = () => {
                 Asjad Yousaf Khan
               </p>
               <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-                Junior AI/ML Engineer
+                Software Engineer & AI Developer
               </p>
             </div>
 

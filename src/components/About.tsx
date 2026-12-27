@@ -3,10 +3,10 @@ import { BadgeCheck, CalendarDays, GraduationCap, MapPin } from 'lucide-react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const focusAreas = [
-  'Machine learning model training, evaluation, and feature engineering',
-  'Computer vision systems for object detection, face detection, and image restoration',
-  'NLP, RAG, LangChain, embeddings, vector databases, and semantic search',
-  'Full-stack AI applications with REST APIs, SQL databases, and practical UI flows',
+  'SaaS products end to end: roles, billing flows, dashboards, QR tracking and offline-first tills',
+  'Full-stack engineering with Next.js, Node.js, PostgreSQL and clean, fast interfaces',
+  'Machine learning and computer vision: detection, restoration, evaluation and honest metrics',
+  'NLP and RAG systems grounded in real documents, with embeddings and semantic search',
 ];
 
 const coursework = [
@@ -37,8 +37,8 @@ const About: React.FC = () => {
             About <span className="text-blue-600 dark:text-blue-300">Me</span>
           </h2>
           <p className="section-subtitle">
-            Computer Science graduate focused on practical AI/ML systems, computer vision, NLP, and
-            full-stack AI applications.
+            Software engineer and AI developer building SaaS products businesses run on, backed by
+            machine learning, computer vision and RAG work.
           </p>
         </div>
 
@@ -53,15 +53,15 @@ const About: React.FC = () => {
               Professional Summary
             </h3>
             <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300">
-              I am a Junior AI/ML Engineer and Computer Science graduate with hands-on experience
-              in machine learning, deep learning, computer vision, natural language processing,
-              retrieval-augmented generation, LangChain, vector databases, and full-stack AI
-              applications.
+              I am a software engineer, AI developer and Computer Science graduate from
+              Quaid-i-Azam University. I founded Novalix, a software house, and build my own
+              products: Dine3D, a restaurant operating system, WarshaRun, a workshop management
+              SaaS, and Tool Mixo, 109 free tools in eight languages.
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300">
-              My project work includes object detection, face detection, speech-based interaction,
-              document question answering, image restoration, sentiment analysis, disease
-              prediction, plagiarism detection, deepfake detection, and business web systems.
+              Alongside the products, my AI work covers object and face detection, document
+              question answering with RAG, image restoration, sentiment analysis, disease
+              prediction and deepfake detection, each documented as a full case study.
             </p>
 
             <div className="mt-7 divide-y divide-slate-200/80 dark:divide-slate-700/70">
@@ -129,9 +129,9 @@ const About: React.FC = () => {
                 Current Focus
               </h4>
               <ul className="mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-300">
-                <li>Building RAG chatbots and document Q&A systems</li>
-                <li>Improving computer vision and deep learning workflows</li>
-                <li>Shipping full-stack AI applications with clean user experiences</li>
+                <li>Shipping Dine3D and WarshaRun to real businesses</li>
+                <li>Growing Tool Mixo with researched, SEO-led tools and guides</li>
+                <li>Client websites and AI automation through Novalix</li>
               </ul>
             </section>
           </aside>

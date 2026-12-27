@@ -15,6 +15,15 @@ interface ProjectCaseStudyProps {
   slug: string;
 }
 
+const getDomainLabel = (url?: string) => {
+  if (!url) return '';
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return url;
+  }
+};
+
 const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({ slug }) => {
   const project = getProjectBySlug(slug);
 
@@ -54,61 +63,69 @@ const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({ slug }) => {
             All Projects
           </button>
 
-          <div className="case-study-hero mt-7">
+          <div className="mt-8 max-w-3xl">
+            <div className="flex flex-wrap gap-2">
+              <span className="rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700 dark:border-blue-500/30 dark:bg-blue-500/10 dark:text-blue-300">
+                {project.category}
+              </span>
+              {project.status && (
+                <span className="rounded-full bg-amber-400 px-3 py-1 text-xs font-semibold text-slate-900">
+                  {project.status}
+                </span>
+              )}
+            </div>
+
+            <h1 className="mt-5 font-display text-4xl font-semibold leading-tight text-slate-900 dark:text-slate-100 sm:text-5xl lg:text-6xl">
+              {project.title}
+            </h1>
+            <p className="mt-4 text-lg font-semibold leading-relaxed text-slate-700 dark:text-slate-200 sm:text-xl">
+              {project.tagline}
+            </p>
+            <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
+              {project.summary}
+            </p>
+
+            <div className="mt-7 flex flex-wrap gap-3">
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary"
+                >
+                  Visit Live Project
+                  <ExternalLink className="ml-2 h-4 w-4" />
+                </a>
+              )}
+              {project.codeUrl && (
+                <a
+                  href={project.codeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary"
+                >
+                  <Github className="mr-2 h-4 w-4" />
+                  View Source
+                </a>
+              )}
+            </div>
+          </div>
+
+          <figure className="case-study-frame mt-10">
+            <div className="case-study-frame-bar" aria-hidden="true">
+              <span className="case-study-frame-dot bg-rose-400" />
+              <span className="case-study-frame-dot bg-amber-400" />
+              <span className="case-study-frame-dot bg-emerald-400" />
+              {project.liveUrl && (
+                <span className="case-study-frame-url">{getDomainLabel(project.liveUrl)}</span>
+              )}
+            </div>
             <img
               src={project.image}
               alt={`${project.title} project visual`}
-              className="absolute inset-0 h-full w-full object-cover"
+              className="aspect-[16/9] w-full object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-slate-950/92 via-slate-950/68 to-slate-950/18" />
-            <div className="relative z-10 max-w-4xl p-6 sm:p-10 lg:p-12">
-              <div className="flex flex-wrap gap-2">
-                <span className="rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-slate-800">
-                  {project.category}
-                </span>
-                {project.status && (
-                  <span className="rounded-full bg-amber-400 px-3 py-1 text-xs font-semibold text-slate-900">
-                    {project.status}
-                  </span>
-                )}
-              </div>
-
-              <h1 className="mt-5 font-display text-4xl font-semibold leading-tight text-white sm:text-5xl lg:text-6xl">
-                {project.title}
-              </h1>
-              <p className="mt-4 max-w-3xl text-lg font-semibold leading-relaxed text-blue-100 sm:text-xl">
-                {project.tagline}
-              </p>
-              <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
-                {project.summary}
-              </p>
-
-              <div className="mt-7 flex flex-wrap gap-3">
-                {project.liveUrl && (
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-primary"
-                  >
-                    Visit Live Project
-                    <ExternalLink className="ml-2 h-4 w-4" />
-                  </a>
-                )}
-                {project.codeUrl && (
-                  <a
-                    href={project.codeUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-xl border border-white/30 bg-white/12 px-5 py-3 text-sm font-semibold text-white backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:bg-white/18"
-                  >
-                    <Github className="mr-2 h-4 w-4" />
-                    View Source
-                  </a>
-                )}
-              </div>
-            </div>
-          </div>
+          </figure>
 
           <div className="case-study-meta">
             <div>
