@@ -1,4 +1,5 @@
 export type ProjectCategory =
+  | 'SaaS Products'
   | 'AI/ML Engineering'
   | 'Computer Vision'
   | 'NLP & Generative AI'
@@ -27,6 +28,431 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    slug: 'warsharun',
+    title: 'WarshaRun',
+    tagline: 'Auto workshop management SaaS for job cards, estimates, approvals, payments and WhatsApp customer updates.',
+    summary:
+      'A complete workshop operating system I am building for auto repair businesses: vehicle intake, digital job cards, itemised estimates, customer approval by link or WhatsApp reply, technician workflow, counter payments, invoices and role-based access for owners, managers, counter staff and mechanics — in English, Arabic and Urdu.',
+    category: 'SaaS Products',
+    image: '/projects/warsharun.jpg',
+    techStack: ['Node.js', 'PostgreSQL', 'Role-Based Access', 'WhatsApp Integration', 'QR Tracking', 'Multilingual EN/AR/UR'],
+    status: 'In Development · Testing',
+    featuredHome: true,
+    caseStudy: {
+      role: 'Founder and full-stack product developer',
+      context:
+        'Most small and mid-size auto workshops still run on paper job cards, phone calls and memory. Estimates get lost, customers keep calling to ask if the car is ready, approvals are verbal, and the owner has no clear view of money, pending jobs or staff work. WarshaRun is being built to replace that with one organised system a workshop team can actually operate from the counter and from a phone.',
+      challenge:
+        'A workshop is not a simple shop. One car can have inspection findings, approved work, extra work discovered later, parts and labour lines, partial payments and a customer who must approve price changes before work continues. The system has to keep that whole story clear for the owner, the mechanic and the customer at the same time, without becoming messy or slow at a busy counter.',
+      approach: [
+        'Designed the product around the real workshop journey: vehicle check-in, inspection, estimate, customer approval, work in progress, quality check, ready, payment and pickup.',
+        'Built proper role-based access with simple presets and editable permissions, so owners, managers, counter staff, mechanics and viewers each see only what their job needs.',
+        'Made WhatsApp the customer channel: professional estimate, status, ready, payment and review messages with a tracking link, QR code and approve/decline by reply.',
+        'Tested the system as an owner, a counter operator and a mechanic, fixing small workflow errors before any workshop is pitched.',
+      ],
+      features: [
+        'Digital job cards with vehicle, customer and service history',
+        'Itemised estimates with parts, labour, tax and discount lines',
+        'Customer approval by secure link, QR code or WhatsApp reply',
+        'Extra-work requests with revised totals and re-approval',
+        'Counter screen for payments, balances due, ready vehicles and shift closing',
+        'Professional invoice PDFs and payment receipts',
+        'Role-based access for owner, manager, counter, mechanic and viewer',
+        'English, Arabic and Urdu interface and customer messages',
+        'Customer car-tracking page with live job status',
+        'Super-admin panel for subscriptions and workshop management',
+      ],
+      results: [
+        'Complete product built and running in a testing environment with demo workshop data across all user roles.',
+        'End-to-end scenario testing covers intake to pickup, partial approval, extra work, payments and refunds.',
+        'Currently in alpha refinement: mobile responsiveness, WhatsApp delivery and real-workshop testing come before public launch.',
+      ],
+    },
+  },
+  {
+    slug: 'dine3d',
+    title: 'Dine3D',
+    tagline: 'Restaurant operating system: POS, kitchen screens, QR ordering, 3D menus, inventory and analytics in one platform.',
+    summary:
+      'My restaurant SaaS product at dine3d.app. One connected system for dine-in, takeaway and delivery orders, an offline-capable till, kitchen display screens, table QR ordering with interactive 3D dishes, recipe-linked inventory, staff roles and sales reporting — built and used in a real restaurant operation.',
+    category: 'SaaS Products',
+    image: '/projects/dine3d.jpg',
+    techStack: ['Next.js', 'Express', 'PostgreSQL', 'Prisma', 'Redis', 'Socket.IO', 'Electron Till App'],
+    liveUrl: 'https://dine3d.app',
+    status: 'Live Product',
+    featuredHome: true,
+    caseStudy: {
+      role: 'Founder and full-stack product developer',
+      context:
+        'Restaurants usually stitch together separate tools for billing, kitchen tickets, guest menus, stock and reports, and every gap between those tools becomes a mistake during service: a missed round, a wrong bill, stock that does not match sales. Dine3D was built as one operating system for the whole restaurant, from the guest scanning a table QR code to the owner checking food cost at night.',
+      challenge:
+        'Restaurant software has to work at speed, under pressure, with staff of different skill levels, and it cannot stop when the internet does. Cashier flows must make the wrong tap hard and the right tap obvious, kitchen and counter must stay in sync in real time, and inventory must deduct by recipe without anyone counting stock by hand after every order.',
+      approach: [
+        'Built the full stack myself: Next.js frontend, Express API, PostgreSQL with Prisma, Redis and Socket.IO for real-time kitchen and order updates.',
+        'Designed error-proof cashier flows: shift and operator state, table and round tracking, separated send-to-kitchen and payment actions, and recovery paths for mistakes.',
+        'Added an offline-capable Windows till application so selling continues through an internet outage and syncs when the connection returns.',
+        'Hardened the product from real restaurant feedback: role-based permissions, discount limits with manager approval, delivery and rider cash reconciliation, and multi-till operation.',
+      ],
+      features: [
+        'POS for dine-in, takeaway and delivery with table management',
+        'Offline till that keeps selling and syncs after reconnecting',
+        'Kitchen display screens with live ticket flow',
+        'Table QR ordering with interactive 3D dish previews',
+        'Recipe-linked inventory with automatic stock deduction',
+        'Staff roles and permissions for owner, manager, cashier, waiter, chef and rider',
+        'Discount controls, split bills, refunds and shift closing',
+        'Delivery dispatch and rider cash settlement',
+        'Sales, food-cost and performance analytics',
+        'Multi-branch workspaces with branch-level access',
+      ],
+      results: [
+        'Live product running a real restaurant operation for months, refined from day-to-day service feedback.',
+        'Complete order loop verified end to end: QR order to POS to kitchen screen to payment to inventory deduction.',
+        'Ongoing hardening programme: payments, demo content and pitch-readiness checks before wider marketing.',
+      ],
+    },
+  },
+  {
+    slug: 'tool-mixo',
+    title: 'Tool Mixo',
+    tagline: 'Free online tools platform: 109 PDF, image and everyday tools in eight languages, no account needed.',
+    summary:
+      'My own tools platform at toolmixo.online. Background removal, image compression, PDF merge and split, QR codes, converters and calculators, each as a fast focused page in eight languages, with a guides section and a sitemap of over a thousand URLs built for search.',
+    category: 'SaaS Products',
+    image: '/projects/tool-mixo.jpg',
+    techStack: ['Next.js', 'Multilingual SEO', 'Image Processing', 'PDF Tools', 'Programmatic Pages'],
+    liveUrl: 'https://toolmixo.online',
+    status: 'Live Product',
+    featuredHome: true,
+    caseStudy: {
+      role: 'Founder, developer and SEO lead',
+      context:
+        'People search Google with one small job: remove a background, compress an image, merge two PDFs. Tool Mixo exists to finish that job fast, free and without forcing an account, in the visitor\'s own language. It is also my live laboratory for SEO: every ranking lesson is tested on my own product first.',
+      challenge:
+        'A tools site lives or dies on search visibility and speed. Each tool needs its own indexable page in every language with correct hreflang, heavy processing must stay fast on a phone connection, and content must answer real searches instead of repeating keywords.',
+      approach: [
+        'Built one Next.js system where every tool is a fast, focused page with clear instructions and instant results.',
+        'Multiplied it properly: eight languages with localised routes, hreflang and a sitemap of over a thousand URLs.',
+        'Chose browser or server processing per tool, so light jobs never upload and heavy jobs like background removal stay optimised.',
+        'Run a research-first daily guides programme: competitor teardown, keyword data, human-written articles and a QA gate before publishing.',
+      ],
+      features: [
+        '109 free tools with no signup or account',
+        'Eight languages with localised routes and hreflang',
+        'Background removal and image processing tools',
+        'PDF merge, split and JPG-to-PDF tools',
+        'QR code, converter and calculator tools',
+        'Guides section written around real search questions',
+        'Search Console monitoring and indexing management',
+      ],
+      results: [
+        'Live platform with over a thousand indexed-target URLs across eight languages.',
+        'Daily publishing and SEO system running with research notes and quality checks for every article.',
+        'Growing search impressions from niche tools rather than competing head-on with giant tool sites.',
+      ],
+    },
+  },
+  {
+    slug: 'sparekart-live',
+    title: 'SpareKart.live',
+    tagline: 'Pakistan\'s multi-vendor auto parts marketplace with vehicle fitment search and verified sellers.',
+    summary:
+      'A live automotive marketplace connecting car owners with verified spare-parts sellers across Pakistan. Customers find parts by vehicle brand, model and year, compare seller prices and stock, and order with cash on delivery, bank transfer, Easypaisa or JazzCash.',
+    category: 'Web Development',
+    image: '/projects/sparekart.jpg',
+    techStack: ['Multi-Vendor E-commerce', 'Fitment Search', 'Seller Dashboard', 'Payments COD/Easypaisa/JazzCash'],
+    liveUrl: 'https://www.sparekart.live/',
+    status: 'Live Marketplace',
+    featuredHome: true,
+    caseStudy: {
+      role: 'Full-stack web developer',
+      context:
+        'Buying car spare parts online in Pakistan is risky: part numbers differ between model years, sellers are unverified, and buyers cannot tell whether a part will actually fit their car. SpareKart was built to make that purchase safe: verified sellers, clear compatibility and local payment methods people already trust.',
+      challenge:
+        'A marketplace has two customers at once. Buyers need fitment confidence, transparent prices and stock status. Sellers need an easy way to list parts and manage orders. The catalogue also has to stay organised across engines, brakes, electrical, lighting, suspension, interior and body parts without becoming a confusing list.',
+      approach: [
+        'Built a vehicle finder first: brand, model and year filtering so customers see parts that fit their exact car.',
+        'Structured the marketplace around verified seller profiles with ratings, pricing, discounts and stock status on every listing.',
+        'Added local checkout reality: cash on delivery across Pakistan, bank transfer, Easypaisa and JazzCash, with free-shipping thresholds.',
+        'Organised discovery through categories, trending parts, new arrivals, top sellers and authentic brand sections.',
+      ],
+      features: [
+        'Multi-vendor marketplace with verified seller stores',
+        'Vehicle finder by brand, model and year',
+        'Categorised parts: engine, brakes, electrical, lighting, suspension, interior, body',
+        'Search with part and category suggestions',
+        'Seller ratings, reviews and top-seller sections',
+        'Cart, checkout and order management',
+        'COD, bank transfer, Easypaisa and JazzCash payments',
+        'Become-a-seller onboarding flow',
+      ],
+      results: [
+        'Live marketplace serving buyers and sellers across Pakistan with local payments and delivery.',
+        'Fitment-first shopping experience that reduces wrong-part purchases.',
+        'Seller ecosystem with city-based stores from Karachi, Lahore, Islamabad, Multan and more.',
+      ],
+    },
+  },
+  {
+    slug: 'novalix',
+    title: 'Novalix',
+    tagline: 'My software house website: web development, e-commerce and AI automation for businesses in the Gulf and beyond.',
+    summary:
+      'The company site for Novalix at novalix.tech, built to win clients: English and Arabic pages for Sharjah, the UAE and Saudi Arabia, service and pricing pages, daily SEO insights, a multilingual chatbot and case studies of shipped products and client websites.',
+    category: 'Web Development',
+    image: '/projects/novalix.jpg',
+    techStack: ['Next.js', 'Arabic/English i18n', 'Local SEO', 'AI Chatbot', 'Content System'],
+    liveUrl: 'https://novalix.tech',
+    status: 'Live · Software House',
+    featuredHome: true,
+    caseStudy: {
+      role: 'Founder and lead developer',
+      context:
+        'Novalix is my software house. Its website has one job: turn a business owner searching in Dubai, Sharjah or Riyadh into an enquiry. That means the site itself has to prove the standard we sell: fast, professional, bilingual where the market needs it, and visibly alive with fresh content.',
+      challenge:
+        'Competing with established agencies means the site cannot look like a template. It needs software-house level design, Arabic and English versions with honest remote-team framing, local SEO pages per market, and a content engine that publishes useful articles every day without sounding machine-written.',
+      approach: [
+        'Built a bold Next.js site with real imagery, smooth motion and one disciplined accent colour.',
+        'Created market pages for Sharjah and Saudi Arabia in English and Arabic with local pricing context and FAQ schema.',
+        'Built a daily insights system: keyword research, competitor teardown, humanised writing and a QA gate before every post goes live.',
+        'Added a professional multilingual chatbot that is updated with every site change, plus WhatsApp enquiry routing.',
+      ],
+      features: [
+        'English and Arabic market pages for UAE and Saudi Arabia',
+        'Service, pricing and case-study pages with clear packages',
+        'Daily SEO insights blog with research-first workflow',
+        'Multilingual AI chatbot with site knowledge',
+        'Selected work showcase of products and client sites',
+        'WhatsApp-first enquiry flow for Gulf clients',
+      ],
+      results: [
+        'Live company platform used daily for client outreach across the UAE, Saudi Arabia, Belgium and Australia.',
+        'Search presence growing through market pages and daily publishing.',
+        'Portfolio proof built from real shipped products: Dine3D, Tool Mixo, NameRankly and client websites.',
+      ],
+    },
+  },
+  {
+    slug: 'namerankly',
+    title: 'NameRankly',
+    tagline: 'US baby-name data platform: popularity rankings from official Social Security records, 1880 to 2025.',
+    summary:
+      'A data product at namerankly.com turning US Social Security Administration birth records into 630 fast pages: a popularity chart for every top name, top-50 rankings for all 50 states, fastest-rising and vintage-comeback lists, a name finder and a two-name comparison tool.',
+    category: 'Web Development',
+    image: '/projects/namerankly.jpg',
+    techStack: ['Next.js Static Site', 'Programmatic SEO', 'SSA Data', 'Cloudflare Edge', 'Structured Data'],
+    liveUrl: 'https://namerankly.com',
+    status: 'Live Product',
+    featuredHome: true,
+    caseStudy: {
+      role: 'Founder and developer',
+      context:
+        'Most baby-name sites recycle opinion lists. Parents actually search for numbers: how popular is this name, is it rising or fading, how does it rank in my state? NameRankly answers with the real record: every figure traces back to official SSA birth data from 1880 to the latest release.',
+      challenge:
+        'A data site needs hundreds of indexable pages that load instantly, each with correct metadata and structured data, generated from one dataset without a database slowing anything down. It also has to earn search traffic in a niche owned by large established sites, so page quality and keyword targeting decide everything.',
+      approach: [
+        'Built one static Next.js system over the SSA dataset: names, states and trend lists generated at build time.',
+        'Designed an editorial data look: bold typography, charts first, one accent colour, no template clutter.',
+        'Mapped keywords from real search suggestions and competitor pages, then retitled finder, compare, list and state pages to match intent.',
+        'Shipped with full technical SEO: sitemap, schema, security headers, IndexNow submission and Search Console monitoring.',
+      ],
+      features: [
+        '630 pages generated from official SSA birth records',
+        'Name popularity charts spanning 1880 to 2025',
+        'Top-50 boy and girl rankings for every US state',
+        'Fastest-rising and vintage-comeback trend lists',
+        'Baby name finder outside the top 100',
+        'Two-name popularity comparison tool',
+        'Username generators for gaming and social profiles',
+      ],
+      results: [
+        'Live since December 2026 with thousands of search impressions in its first days.',
+        'Hundreds of pages earning impressions, led by name and username-generator searches.',
+        'Running a measured 21-day growth test with clear indexing, impression and click targets.',
+      ],
+    },
+  },
+  {
+    slug: 'climate-care-australia',
+    title: 'Climate Care Australia',
+    tagline: 'Victorian home energy upgrades website with rebates guidance, savings calculator and local SEO for 49 service areas.',
+    summary:
+      'A client website for an Australian energy-upgrades business: solar, battery, heat pump and air-conditioning services, Victorian rebate explanations, an interactive savings estimator, service-area pages and a quote flow built to turn local searches into enquiries.',
+    category: 'Web Development',
+    image: '/projects/climate-care-australia.jpg',
+    techStack: ['Next.js', 'Local SEO', 'Savings Calculator', 'Service-Area Pages', 'Cloudflare Pages'],
+    liveUrl: 'https://climate-care-australia.pages.dev',
+    status: 'Live Client Website',
+    featuredHome: true,
+    caseStudy: {
+      role: 'Lead web developer',
+      context:
+        'Homeowners in Victoria searching for solar, batteries or heat pumps need two answers fast: what will it cost after rebates, and who serves my suburb? This site was built to answer both on the first screen and then guide the visitor to a quote request.',
+      challenge:
+        'Energy upgrades are a trust and numbers purchase. Rebate rules are confusing, savings claims are everywhere, and local competitors crowd every suburb search. The site needed credible estimates, clear eligibility guidance and deep local pages without becoming a wall of text.',
+      approach: [
+        'Built service pages for solar, battery, heat pump, air conditioning and electrification with cost guides and eligibility checklists.',
+        'Created an interactive savings estimator showing annual, monthly and ten-year savings with rebate lines per service.',
+        'Generated local SEO coverage across 49 Victorian service areas with an animated regional routes map.',
+        'Kept one clear conversion path: claim estimate, short quote form, no duplicate competing calls to action.',
+      ],
+      features: [
+        'Six detailed service pages with cost and rebate guidance',
+        'Interactive savings and rebate estimator',
+        '49 service-area pages for local search coverage',
+        'Animated Victoria service-region map',
+        'Quote request flow with compact mobile form',
+        'Fast static delivery on Cloudflare Pages',
+      ],
+      results: [
+        'Live client website with complete service, rebate and local-area coverage.',
+        'Estimator and quote flow verified on mobile and desktop.',
+        'Ready for custom domain, analytics and Search Console once client details are confirmed.',
+      ],
+    },
+  },
+  {
+    slug: 'hr-associates',
+    title: 'HR Associates',
+    tagline: 'Premium Lahore tax consultancy website built for local search: filer registration, returns, NTN and business setup.',
+    summary:
+      'A 12-page website for a Johar Town, Lahore tax consultancy. Service pages for income tax filing, filer registration, NTN, sales tax and company registration, written for Lahore searches and wired to WhatsApp so visitors become clients.',
+    category: 'Web Development',
+    image: '/projects/hr-associates.jpg',
+    techStack: ['Local SEO', 'Service Pages', 'WhatsApp Leads', 'Fast Static Site', 'Schema'],
+    liveUrl: 'https://hr-associates.pages.dev',
+    status: 'Live Client Website',
+    featuredHome: true,
+    caseStudy: {
+      role: 'Web developer and local SEO',
+      context:
+        'People in Lahore search for a tax consultant when a deadline or a notice forces the issue. They need to trust the firm in seconds and reach it in one tap. HR Associates needed a premium presence that ranks for those searches and converts them through WhatsApp.',
+      challenge:
+        'Tax services are easy to list and hard to differentiate. The site had to explain filer benefits, return filing and registrations in plain language, look established enough for business clients, and stay fast and flawless on mobile, where most local searches happen.',
+      approach: [
+        'Built 12 pages: home, about, contact and eight focused service pages, each targeting a real Lahore search.',
+        'Wrote benefit-first copy: become a filer, stop paying higher non-filer rates, reconciled wealth statements.',
+        'Wired every page to WhatsApp with the office location, phone and social proof visible.',
+        'Verified every page live, including sitemap, robots and mobile layout details.',
+      ],
+      features: [
+        'Eight tax service pages for Lahore local SEO',
+        'WhatsApp-first contact on every page',
+        'Premium navy and green professional design',
+        'FAQs answering common filer and NTN questions',
+        'Fast static pages with structured data',
+      ],
+      results: [
+        'Live website with all pages verified and mobile-polished.',
+        'Clear path from Google search to WhatsApp enquiry.',
+        'Ready for custom domain and Google Business Profile alignment.',
+      ],
+    },
+  },
+  {
+    slug: 'royal-essence',
+    title: 'Royal Essence',
+    tagline: 'Luxury fragrance e-commerce storefront with scent-note storytelling, gift sets and mobile-first checkout.',
+    summary:
+      'A Shopify store for a Pakistani artisan perfume brand. Rich imagery, top-heart-base scent breakdowns, customer reviews and gift-set presentation designed to sell a product customers cannot smell through a screen.',
+    category: 'Web Development',
+    image: '/projects/royal-essence.jpg',
+    techStack: ['Shopify', 'E-commerce', 'Luxury Branding', 'Mobile Checkout'],
+    liveUrl: 'https://royalessence.pk/',
+    status: 'Live Store',
+    caseStudy: {
+      role: 'E-commerce web developer',
+      context:
+        'Luxury fragrance online lives on imagination: the customer must feel the scent and the brand before paying. Royal Essence needed a storefront that carries that prestige while keeping buying simple on a phone.',
+      challenge:
+        'Perfume pages must communicate notes, longevity and occasion without overwhelming the buyer, and the design must feel premium at every step from collection to checkout.',
+      approach: [
+        'Designed elegant product pages with scent pyramids: top, heart and base notes.',
+        'Presented gift sets and bestsellers with rich imagery and review proof.',
+        'Optimised the mobile journey: quick product scanning, clear pricing, smooth checkout.',
+      ],
+      features: [
+        'Luxury fragrance brand presentation',
+        'Scent-note breakdowns on product pages',
+        'Gift set and collection merchandising',
+        'Customer reviews and ratings',
+        'Mobile-optimised Shopify checkout',
+      ],
+      results: [
+        'Live storefront selling premium perfumes and gift sets online.',
+        'Brand perception lifted through consistent luxury presentation.',
+      ],
+    },
+  },
+  {
+    slug: 'sirha-decor',
+    title: 'Sirha Decor',
+    tagline: 'Personalized home decor store with photo upload, custom text and live product preview.',
+    summary:
+      'A Shopify store for personalized wooden gifts, photo prints and laser-engraved wall art. Customers upload a photo, add their text and preview the finished piece before ordering, all from a mobile-first storefront.',
+    category: 'Web Development',
+    image: '/projects/sirha-decor.jpg',
+    techStack: ['Shopify', 'Product Customizer', 'Photo Upload', 'Mobile-First Theme'],
+    liveUrl: 'https://sirhadecor.com/',
+    status: 'Live Store',
+    caseStudy: {
+      role: 'E-commerce web developer',
+      context:
+        'Personalized decor is bought emotionally and customised carefully. If uploading a photo or adding names feels risky, the order never happens. Sirha Decor needed customisation that feels guided and safe.',
+      challenge:
+        'Custom fields, photo uploads and previews must work flawlessly on small screens, and customers need confidence that the finished engraved piece will match what they designed.',
+      approach: [
+        'Integrated product customizer blocks for photo upload and custom text.',
+        'Added live preview so buyers see their personalization before checkout.',
+        'Built a mobile-first theme with quick cart and WhatsApp support for custom-order questions.',
+      ],
+      features: [
+        'Photo upload and custom text fields',
+        'Live personalized product preview',
+        'Mobile-first Shopify theme',
+        'Quick cart drawer and order tracking',
+        'WhatsApp customer support integration',
+      ],
+      results: [
+        'Live store taking personalized decor orders with fewer support questions.',
+        'Customisation flow that works end to end on mobile.',
+      ],
+    },
+  },
+  {
+    slug: 'your-money-calc',
+    title: 'Your Money Calc',
+    tagline: 'Finance calculators hub: mortgage, loan, compound interest, retirement, salary and savings tools.',
+    summary:
+      'A complete finance hub built and ready to launch: 27 pages with eight verified calculators, long-tail answer pages and guides, designed for search traffic in personal-finance questions people ask every month.',
+    category: 'Web Development',
+    image: '/projects/your-money-calc.jpg',
+    techStack: ['Next.js', 'Finance Calculators', 'Programmatic SEO', 'Verified Maths'],
+    status: 'Built · Launch Pending',
+    caseStudy: {
+      role: 'Founder and developer',
+      context:
+        'Personal-finance searches are evergreen: mortgage payments, loan costs, retirement targets, take-home salary. Your Money Calc was built as a focused hub answering those questions with instant calculators instead of articles that bury the number.',
+      challenge:
+        'Finance tools must be mathematically exact and instantly understandable. A wrong monthly payment destroys trust, and each calculator needs its own search-targeted page with explanations a first-time borrower can follow.',
+      approach: [
+        'Built eight calculators with tested formulas: mortgage, loan, compound interest, retirement, salary, credit-card payoff, refinance and savings.',
+        'Verified the maths with automated tests, including known mortgage payment examples.',
+        'Created long-tail pages and guides around real calculator searches, with sitemap and SEO structure ready.',
+      ],
+      features: [
+        'Eight finance calculators with verified formulas',
+        '27 pages including guides and long-tail answers',
+        'Clear result breakdowns, not just a single number',
+        'SEO structure ready for launch',
+      ],
+      results: [
+        'Complete hub built, tested and ready to go live on its domain.',
+        'Calculator maths verified 22 of 22 automated tests.',
+      ],
+    },
+  },
   {
     slug: 'ai-vision-assistant-app',
     title: 'AI Vision Assistant App',
@@ -108,8 +534,7 @@ export const projects: Project[] = [
       'https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop',
     techStack: ['RAG', 'Vector Database', 'Embeddings', 'Semantic Search', 'LangChain'],
     status: 'RAG System',
-    featuredHome: true,
-    caseStudy: {
+        caseStudy: {
       role: 'RAG workflow developer',
       context:
         'The chatbot improves access to department information by answering questions from stored documents instead of relying only on general model knowledge.',
@@ -143,8 +568,7 @@ export const projects: Project[] = [
       'https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop',
     techStack: ['Computer Vision', 'Image Processing', 'OpenCV', 'Restoration'],
     status: 'Vision System',
-    featuredHome: true,
-    caseStudy: {
+        caseStudy: {
       role: 'Computer vision developer',
       context:
         'Pixify targets old, torn, damaged, and low-quality photos that need automated enhancement before personal or professional reuse.',
@@ -214,8 +638,7 @@ export const projects: Project[] = [
       'https://images.pexels.com/photos/4173251/pexels-photo-4173251.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop',
     techStack: ['Python', 'Scikit-learn', 'Pandas', 'Streamlit', 'Classification'],
     status: 'Live Demo',
-    featuredHome: true,
-    caseStudy: {
+        caseStudy: {
       role: 'Machine learning developer',
       context:
         'The system turns structured health-related features into prediction results through a simple deployed interface.',
@@ -452,9 +875,9 @@ export const projects: Project[] = [
   {
     slug: 'ebn-al-arab',
     title: 'Ebn Al Arab',
-    tagline: 'Production-ready business website with professional brand presentation.',
+    tagline: 'Industrial website for a Jeddah porta cabin and modular buildings company in Saudi Arabia.',
     summary:
-      'Responsive business website with clear service content, polished UI, and conversion-focused page structure.',
+      'Live website presenting porta cabins, modular offices, staff accommodation and steel fabrication to contractors across Saudi Arabia, with galleries, specifications and WhatsApp quotation enquiries.',
     category: 'Web Development',
     liveUrl: 'https://ebnalarab.com',
     image:
@@ -591,75 +1014,6 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: 'sparekart-live',
-    title: 'SpareKart.live',
-    tagline: 'E-commerce web project for spare parts discovery and sales.',
-    summary:
-      'Web development project focused on product browsing, commerce structure, and clear customer-facing inventory presentation.',
-    category: 'Web Development',
-    liveUrl: 'https://sparekart.live',
-    image:
-      'https://images.pexels.com/photos/4489794/pexels-photo-4489794.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop',
-    techStack: ['E-commerce', 'JavaScript', 'Inventory UI', 'Responsive Design'],
-    status: 'Web Project',
-    caseStudy: {
-      role: 'Web developer',
-      context:
-        'SpareKart.live is an e-commerce-oriented project built around product discovery and customer browsing.',
-      challenge:
-        'The project needed product structure, inventory presentation, and a straightforward path for users to evaluate items.',
-      approach: [
-        'Organized product information around browse and comparison behavior.',
-        'Designed responsive pages for product categories and item discovery.',
-        'Focused on clear content, commerce readiness, and customer usability.',
-      ],
-      features: [
-        'Product browsing interface',
-        'Inventory presentation',
-        'Responsive commerce layout',
-        'Customer-facing product details',
-      ],
-      results: [
-        'Built a practical e-commerce project for spare parts presentation.',
-        'Expanded web development experience across commerce workflows.',
-      ],
-    },
-  },
-  {
-    slug: 'dine3d',
-    title: 'Dine3D',
-    tagline: 'Restaurant and dining web experience with modern presentation.',
-    summary:
-      'Web project for presenting dining content with engaging visual structure, service details, and responsive user experience.',
-    category: 'Web Development',
-    image:
-      'https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop',
-    techStack: ['Web Development', 'Responsive UI', 'Restaurant Website', 'JavaScript'],
-    status: 'Web Project',
-    caseStudy: {
-      role: 'Frontend web developer',
-      context:
-        'Dine3D presents restaurant-oriented content through a modern, visually engaging website experience.',
-      challenge:
-        'The project needed to make dining information attractive and easy to navigate across screen sizes.',
-      approach: [
-        'Created structured page sections for restaurant content and visitor discovery.',
-        'Used responsive layouts to keep menus and details readable on mobile.',
-        'Focused on visual polish suited to food and hospitality presentation.',
-      ],
-      features: [
-        'Restaurant-focused page layout',
-        'Responsive content sections',
-        'Visual service presentation',
-        'Customer-friendly navigation',
-      ],
-      results: [
-        'Delivered a polished web development project for a dining concept.',
-        'Practiced hospitality-focused UI and responsive presentation.',
-      ],
-    },
-  },
-  {
     slug: 'kitchub-store',
     title: 'Kitchub.store',
     tagline: 'Kitchen product store with e-commerce-style product presentation.',
@@ -733,6 +1087,7 @@ export const projects: Project[] = [
 
 export const projectCategories: Array<'All' | ProjectCategory> = [
   'All',
+  'SaaS Products',
   'AI/ML Engineering',
   'Computer Vision',
   'NLP & Generative AI',

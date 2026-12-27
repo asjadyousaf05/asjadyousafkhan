@@ -217,7 +217,7 @@ const Hero: React.FC = () => {
 
             <div className="mt-5 grid grid-cols-3 divide-x divide-slate-200/80 border-y border-slate-200/80 py-4 text-center dark:divide-slate-700/70 dark:border-slate-700/70">
               <div className="px-3">
-                <p className="font-display text-2xl font-semibold text-blue-600 dark:text-blue-300">20</p>
+                <p className="font-display text-2xl font-semibold text-blue-600 dark:text-blue-300">29</p>
                 <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">Projects</p>
               </div>
               <div className="px-3">

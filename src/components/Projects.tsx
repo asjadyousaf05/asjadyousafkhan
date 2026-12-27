@@ -63,8 +63,8 @@ const Projects: React.FC = () => {
             Featured <span className="text-blue-600 dark:text-blue-300">Projects</span>
           </h2>
           <p className="section-subtitle">
-            A focused preview of AI systems, computer vision products, RAG workflows, and live web
-            projects. The complete catalog has {projects.length} projects with individual case
+            Latest work first: SaaS products I founded, live marketplaces and client websites,
+            plus AI systems, computer vision and RAG workflows. The complete catalog has {projects.length} projects with individual case
             studies.
           </p>
         </div>

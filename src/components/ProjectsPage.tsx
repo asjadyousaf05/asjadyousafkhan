@@ -42,7 +42,7 @@ const ProjectsPage: React.FC = () => {
                 Complete Project Catalog
               </span>
               <h1 className="mt-5 font-display text-4xl font-semibold leading-tight text-slate-900 dark:text-slate-100 sm:text-5xl">
-                AI, ML, computer vision, NLP, and web development work.
+                SaaS products, live websites, AI, ML and computer vision work.
               </h1>
               <p className="mt-5 max-w-3xl text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
                 Browse the full portfolio without making the homepage too long. Each project opens
@@ -59,8 +59,8 @@ const ProjectsPage: React.FC = () => {
                 Portfolio projects
               </p>
               <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                Including final year AI work, RAG systems, image restoration, deepfake detection,
-                deployed ML demos, and business websites.
+                Including founded SaaS products, marketplaces, client websites, final year AI work,
+                RAG systems, image restoration and deployed ML demos.
               </p>
             </div>
           </div>
