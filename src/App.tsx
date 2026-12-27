@@ -5,6 +5,7 @@ import Projects from './components/Projects';
 import Skills from './components/Skills';
 import About from './components/About';
 import Contact from './components/Contact';
+import Faq from './components/Faq';
 import Footer from './components/Footer';
 import SEO from './components/SEO';
 import Chatbot from './components/Chatbot';
@@ -13,7 +14,7 @@ import ProjectCaseStudy from './components/ProjectCaseStudy';
 
 function App() {
   const [pathname, setPathname] = useState(() =>
-    typeof window === 'undefined' ? '/' : window.location.pathname,
+    typeof window === 'undefined' ? '/' : window.location.pathname.replace(/\/+$/, '') || '/',
   );
   const [darkMode, setDarkMode] = useState<boolean>(() => {
     if (typeof window === 'undefined') return false;
@@ -31,7 +32,8 @@ function App() {
   }, [darkMode]);
 
   useEffect(() => {
-    const handleRouteChange = () => setPathname(window.location.pathname);
+    const handleRouteChange = () =>
+      setPathname(window.location.pathname.replace(/\/+$/, '') || '/');
     window.addEventListener('popstate', handleRouteChange);
     return () => window.removeEventListener('popstate', handleRouteChange);
   }, []);
@@ -51,6 +53,7 @@ function App() {
         <Projects />
         <Skills />
         <About />
+        <Faq />
         <Contact />
       </main>
     );

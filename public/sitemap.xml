@@ -1,52 +1,241 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://asjadyousaf.me/</loc>
+    <loc>https://www.asjadyousaf.me/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://asjadyousaf.me/og-image.jpg</image:loc>
-      <image:title>Asjad Yousaf Khan Portfolio</image:title>
-      <image:caption>Junior AI/ML Engineer Portfolio</image:caption>
+      <image:loc>https://www.asjadyousaf.me/og-image.jpg</image:loc>
+      <image:title>Asjad Yousaf Khan, Software Engineer and AI Developer</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://asjadyousaf.me/projects</loc>
+    <loc>https://www.asjadyousaf.me/projects</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  <url><loc>https://asjadyousaf.me/projects/ai-vision-assistant-app</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/v-prep-ai-interview-platform</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/cs-qau-chatbot</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/pixify-image-restoration</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/deepfake-detection-faceforensics</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/disease-predictor</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/opinion-miner</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/ai-recipe-bot</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/ai-plagiarism-checker</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/machine-learning-practice-portfolio</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/movie-recommender-system</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/disaster-tweets-detector</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/ebn-al-arab</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/albark-ls</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/porta-cabins-online</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/rapid-kitchen</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/sparekart-live</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/dine3d</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/kitchub-store</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/tamkeenzone</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/warsharun</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/tool-mixo</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/novalix</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/namerankly</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/climate-care-australia</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/hr-associates</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/royal-essence</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/sirha-decor</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://asjadyousaf.me/projects/your-money-calc</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/warsharun</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/warsharun.jpg</image:loc>
+      <image:title>WarshaRun</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/dine3d</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/dine3d.jpg</image:loc>
+      <image:title>Dine3D</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/tool-mixo</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/tool-mixo.jpg</image:loc>
+      <image:title>Tool Mixo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/sparekart-live</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/sparekart.jpg</image:loc>
+      <image:title>SpareKart.live</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/novalix</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/novalix.jpg</image:loc>
+      <image:title>Novalix</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/namerankly</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/namerankly.jpg</image:loc>
+      <image:title>NameRankly</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/climate-care-australia</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/climate-care-australia.jpg</image:loc>
+      <image:title>Climate Care Australia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/hr-associates</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/hr-associates.jpg</image:loc>
+      <image:title>HR Associates</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/royal-essence</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/royal-essence.jpg</image:loc>
+      <image:title>Royal Essence</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/sirha-decor</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/sirha-decor.jpg</image:loc>
+      <image:title>Sirha Decor</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/your-money-calc</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/your-money-calc.jpg</image:loc>
+      <image:title>Your Money Calc</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/ai-vision-assistant-app</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/v-prep-ai-interview-platform</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/cs-qau-chatbot</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/pixify-image-restoration</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/deepfake-detection-faceforensics</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/disease-predictor</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/opinion-miner</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/ai-recipe-bot</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/ai-plagiarism-checker</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/machine-learning-practice-portfolio</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/movie-recommender-system</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/disaster-tweets-detector</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/ebn-al-arab</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.asjadyousaf.me/projects/ebn-al-arab.jpg</image:loc>
+      <image:title>Ebn Al Arab</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/albark-ls</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/porta-cabins-online</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/rapid-kitchen</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/kitchub-store</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asjadyousaf.me/projects/tamkeenzone</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

@@ -1,0 +1,39 @@
+# Asjad Yousaf Khan — Software Engineer & AI Developer
+
+> Asjad Yousaf Khan is a software engineer and AI developer from Pakistan, a Computer Science graduate of Quaid-i-Azam University Islamabad, and the founder of Novalix (https://novalix.tech), a software house. He builds SaaS products, AI systems, marketplaces and business websites for clients worldwide, working remotely from Pakistan.
+
+## Own products
+
+- [Dine3D](https://www.asjadyousaf.me/projects/dine3d): live restaurant operating system at dine3d.app — POS for dine-in, takeaway and delivery, offline till, kitchen display screens, table QR ordering with 3D dishes, recipe-linked inventory, staff roles and analytics. Running in a real restaurant operation.
+- [WarshaRun](https://www.asjadyousaf.me/projects/warsharun): auto workshop management SaaS — digital job cards, itemised estimates, customer approval by link, QR or WhatsApp reply, counter payments, invoice PDFs and role-based access in English, Arabic and Urdu. Status: in development and testing, not yet publicly launched.
+- [Tool Mixo](https://www.asjadyousaf.me/projects/tool-mixo): free online tools platform at toolmixo.online — 109 PDF, image and everyday tools in eight languages, no account needed.
+- [SpareKart.live](https://www.asjadyousaf.me/projects/sparekart-live): multi-vendor auto parts marketplace for Pakistan with vehicle fitment search and local payment methods.
+- [NameRankly](https://www.asjadyousaf.me/projects/namerankly): baby-name data platform at namerankly.com built on official US Social Security Administration records from 1880 to 2025.
+
+## Services (via Novalix)
+
+SaaS and web application development, business websites, e-commerce stores, AI automation, chatbots, and SEO-focused content systems, including English and Arabic sites for Gulf markets. Company site: https://novalix.tech
+
+## Skills
+
+SaaS product engineering (multi-tenant workspaces, role-based access, POS, QR ordering, WhatsApp approvals), full-stack development (Next.js, React, Node.js, TypeScript, PostgreSQL, Prisma, Redis, Socket.IO, Electron), machine learning (scikit-learn, TensorFlow, PyTorch), computer vision (OpenCV, object and face detection, image restoration, deepfake detection), NLP and generative AI (RAG, LangChain, vector databases, embeddings, semantic search), and technical/local SEO with programmatic pages.
+
+## Key pages
+
+- [Home](https://www.asjadyousaf.me/): who Asjad is, featured work, skills and FAQ.
+- [All projects](https://www.asjadyousaf.me/projects): 29 project case studies with context, challenge, approach, features, results and stack.
+- [Novalix case study](https://www.asjadyousaf.me/projects/novalix): his software house website for Gulf and international clients.
+- [Climate Care Australia](https://www.asjadyousaf.me/projects/climate-care-australia): client website for Victorian home energy upgrades.
+- [HR Associates](https://www.asjadyousaf.me/projects/hr-associates): client website for a Lahore tax consultancy.
+- [EBN AL ARAB](https://www.asjadyousaf.me/projects/ebn-al-arab): client website for a Jeddah porta cabin company.
+
+## Facts
+
+- Name: Asjad Yousaf Khan
+- Role: Software Engineer & AI Developer; founder of Novalix
+- Education: Bachelor's in Computer Science, Quaid-i-Azam University Islamabad
+- Based in: Pakistan; works remotely worldwide
+- Languages: English, Urdu; builds English, Arabic and Urdu products
+- Contact email: asjadyousafkhan07@gmail.com
+- GitHub: https://github.com/asjadyousaf05
+- LinkedIn: https://www.linkedin.com/in/asjad-yousaf-khan-066680269
