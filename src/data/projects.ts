@@ -880,8 +880,7 @@ export const projects: Project[] = [
       'Live website presenting porta cabins, modular offices, staff accommodation and steel fabrication to contractors across Saudi Arabia, with galleries, specifications and WhatsApp quotation enquiries.',
     category: 'Web Development',
     liveUrl: 'https://ebnalarab.com',
-    image:
-      'https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop',
+    image: '/projects/ebn-al-arab.jpg',
     techStack: ['React', 'Node.js', 'Responsive UI', 'Business Website'],
     status: 'Live Project',
     featuredHome: true,
